@@ -1,0 +1,65 @@
+<Project Sdk="Microsoft.NET.Sdk.Razor">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <AssemblyName>AIImageGenerator</AssemblyName>
+    <RootNamespace>AIImageGenerator</RootNamespace>
+    <AddRazorSupportForMvc>true</AddRazorSupportForMvc>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    
+    <!-- Package Metadata -->
+    <PackageId>AIImageGenerator.Optimizely</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>GenieAI</Authors>
+    <Company>GenieAI</Company>
+    <Product>AI Image Generator for Optimizely</Product>
+    <Description>AI-powered product image generator extension for Optimizely Commerce 14 and CMS 12. Generate professional product images using AI directly within the Commerce Manager. Features include custom prompts, lifestyle image blending, and secure API integration.</Description>
+    <Copyright>Copyright © 2025 GenieAI. All rights reserved.</Copyright>
+    <PackageTags>Optimizely;Commerce;CMS;AI;Image;Generator;Product;Photography;E-commerce;Catalog</PackageTags>
+    
+    <!-- URLs and Links -->
+    <PackageProjectUrl>https://www.genieai.com</PackageProjectUrl>
+    <!-- RepositoryUrl removed - this is a commercial closed-source product -->
+    
+    <!-- Documentation -->
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>icon.png</PackageIcon>
+    <PackageReleaseNotes>Initial release with AI-powered image generation based on your current product image, product name and description.</PackageReleaseNotes>
+    
+    <!-- License -->
+    <PackageLicenseFile>LICENSE.txt</PackageLicenseFile>
+    <PackageRequireLicenseAcceptance>true</PackageRequireLicenseAcceptance>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="EPiServer.CMS.UI.Core" Version="12.0.0" />
+    <PackageReference Include="EPiServer.Commerce.Core" Version="14.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="module.config" />
+    <EmbeddedResource Include="ClientResources\**\*" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Exclude example/documentation files from compilation -->
+    <Compile Remove="Examples\**\*.cs" />
+    <Compile Remove="PropertyDefinitions\**\*.cs" />
+    
+    <!-- But include them as content in the package for reference -->
+    <None Include="Examples\**\*.cs" Pack="true" PackagePath="content\Examples\" />
+    <None Include="PropertyDefinitions\**\*.cs" Pack="true" PackagePath="content\PropertyDefinitions\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Package files for NuGet.org -->
+    <None Include="README.md" Pack="true" PackagePath="\" />
+    <None Include="LICENSE.txt" Pack="true" PackagePath="\" />
+    <None Include="icon.png" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>

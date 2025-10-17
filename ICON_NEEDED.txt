@@ -1,0 +1,39 @@
+PACKAGE ICON REQUIRED
+=====================
+
+For NuGet.org publication, you need a package icon.
+
+Requirements (Microsoft Best Practices):
+- Format: PNG
+- Size: 128x128 pixels
+- Background: Transparent
+- Filename: icon.png
+
+What to Include:
+- Your GenieAI logo, or
+- An AI/robot/image icon representing the product
+- Modern, clean design
+- Recognizable at small sizes
+
+Tools to Create:
+1. Adobe Illustrator/Photoshop
+2. Canva (canva.com)
+3. Figma (figma.com)
+4. Online icon generators
+
+Quick Option:
+Use a free icon from:
+- flaticon.com
+- icons8.com
+- iconmonstr.com
+
+Suggestions for Icon Design:
+- AI brain + camera icon
+- Robot + image icon
+- Optimizely "O" + AI sparkle
+- Product photo with AI glow effect
+
+Save as: icon.png
+Place in: c:\Users\Juan\Dropbox\Projekt\Menigo\ImageGenerator\OptimizelyExtension\
+
+Once created, delete this file and the build will work!
